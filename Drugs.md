@@ -60,4 +60,3 @@
 * glowing
 * weakness
 * poison
-* 
