@@ -1,16 +1,19 @@
-# Recipes
-
-## LSD
+# LSD
+## Recipe
 ![](https://www.spigotmc.org/attachments/lsd-png.499358/)
 
-## Mushroom
+# Mushroom
+## Recipe
 ![](https://www.spigotmc.org/attachments/mushroom-png.499359/)
 
-## Weed
+# Weed
+## Recipe
 ![](https://www.spigotmc.org/attachments/weed-png.499360/)
 
-## Cocaine
+# Cocaine
+## Recipe
 ![](https://www.spigotmc.org/attachments/cocaine-png.499361/)
 
-## Heroin
+# Heroin
+## Recipe
 ![](https://www.spigotmc.org/attachments/heroint-png.499362/)
