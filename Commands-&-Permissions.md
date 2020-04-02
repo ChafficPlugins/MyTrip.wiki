@@ -11,18 +11,39 @@
 
 ## /mytrip reload
 * reloads config file
-
-
+> 
+> 
+> 
 # Permissions
 
-## mytrip.wheat
-* allows use of weed
+You don't have to use permissions. Plugin works fine without them.
 
 ## mytrip.wheat
 * allows use of weed
 
-## mytrip.wheat
-* allows use of weed
+## mytrip.sugar
+* allows use of cocaine
 
-## mytrip.wheat
-* allows use of weed
+## mytrip.paper
+* allows use of lsd
+
+## mytrip.sugarcane
+* allows use of heroin
+
+## mytrip.mushroom
+* allows use of mushroom
+
+## mytrip.remove
+* allows use of /mytrip remove
+
+## mytrip.main
+* allows use of /mytrip
+
+## mytrip.reload
+* allows use of /mytrip reload
+
+## mytrip.help
+* allows use of /mytrip help
+
+## mytrip.*
+* allows use of all commans
