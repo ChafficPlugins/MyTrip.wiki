@@ -12,6 +12,9 @@
 * confusion (260 sec)
 * wither (260 sec)
 
+## Overdose
+On average 16 doses leads to quick death. Mixed consumption can make it happen earlier.
+
 
 # Mushroom
 ## Recipe
@@ -23,6 +26,9 @@
 * confusion
 * poison
 * blindness
+
+## Overdose
+An mushroom overdose is not possible, but mixed with other drugs an overdose can happen earlier.
 
 
 # Weed
@@ -36,6 +42,9 @@
 * hunger
 * slow digging
 
+## Overdose
+An weed overdose is not possible, but mixed with other drugs an overdose can happen earlier.
+
 
 # Cocaine
 ## Recipe
@@ -46,6 +55,9 @@
 * increase damage
 * luck
 * blindness
+
+## Overdose
+On average 5 doses leads to quick death. Mixed consumption can make it happen earlier.
 
 
 # Heroin
@@ -60,3 +72,6 @@
 * glowing
 * weakness
 * poison
+
+## Overdose
+On average 3 doses leads to quick death. Mixed consumption can make it happen earlier.
