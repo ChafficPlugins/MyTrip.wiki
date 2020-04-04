@@ -62,7 +62,7 @@ On average 5 doses leads to quick death. Mixed consumption can make it happen ea
 
 # Heroin
 ## Recipe
-![](https://www.spigotmc.org/attachments/heroint-png.499362/)
+![]https://www.spigotmc.org/attachments/heroint-png.499362/
 
 ## Effects
 * jump
