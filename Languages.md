@@ -22,4 +22,4 @@ translator: _jappie_
 
 ## Lithuanian
 setting: LT
-translator: (izyggis)[https://www.spigotmc.org/members/izygiss.116893/]
+translator: [izyggis](https://www.spigotmc.org/members/izygiss.116893/)
