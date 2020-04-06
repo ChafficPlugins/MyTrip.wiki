@@ -1,5 +1,8 @@
 # Commands
 
+## mytrip.*
+* allows use of all commans and drugs
+
 ## /mytrip
 * returns a list of all usable commands
 
@@ -16,23 +19,6 @@
 > 
 # Permissions
 
-You don't have to use permissions. Plugin works fine without them.
-
-## mytrip.wheat
-* allows use of weed
-
-## mytrip.sugar
-* allows use of cocaine
-
-## mytrip.paper
-* allows use of lsd
-
-## mytrip.sugarcane
-* allows use of heroin
-
-## mytrip.mushroom
-* allows use of mushroom
-
 ## mytrip.remove
 * allows use of /mytrip remove
 
@@ -45,5 +31,12 @@ You don't have to use permissions. Plugin works fine without them.
 ## mytrip.help
 * allows use of /mytrip help
 
-## mytrip.*
-* allows use of all commans
+## mytrip.craft.<drugnumber>
+* allows to craft drug with drugnumber
+
+## mytrip.use.<drugnumber>
+* allows to consume drug with drugnumber
+
+### How to find out drugnumber
+Enter drugs.yml
+![](https://www.spigotmc.org/attachments/drugcreation-png.501022/)
