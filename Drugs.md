@@ -8,7 +8,7 @@ All drugs are working exactly like this but with their own ingrediants.
 # Creating own drugs
 
 ## drugs.yml
-`'1': //put drugnumber here
+'1': //put drugnumber here
   information:
     Displayname: Codein //durgname
     ingredients: SPONGE //items to craft drug
@@ -20,5 +20,5 @@ All drugs are working exactly like this but with their own ingrediants.
   consume:
     duration: 60 //time the drug effects last on average
     overdose: 5 //amount of drugs you ordinary have to take to die
-  drugnumber: 1 //put drugnumber also here`
+  drugnumber: 1 //put drugnumber also here
 drugnumber has to always be one higher then drugnumber of the drug above
