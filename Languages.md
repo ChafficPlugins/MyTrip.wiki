@@ -1,25 +1,33 @@
-# Can be choosen in langauge.yml (since v0.1.1-alpha.6)
+# Can be choosen in config.yml (since v0.1.1-alpha.6)
 
 ## English
-setting: EN
+language: EN
 translator: [Chaffic](https://www.spigotmc.org/resources/authors/chaffic.308193/)
 
 ## German
-setting: DE
+language: DE
 translator: [Chaffic](https://www.spigotmc.org/resources/authors/chaffic.308193/)
 
 ## French
-setting: FR
+language: FR
 translator: [Chaffic](https://www.spigotmc.org/resources/authors/chaffic.308193/)
 
 ## Italian
-setting: IT
+language: IT
 translator: [JustKing04](https://www.spigotmc.org/members/justking04.721552/)
 
 ## Dutch
-setting: NE
+language: NE
 translator: _jappie_
 
 ## Lithuanian
-setting: LT
+language: LT
 translator: [izyggis](https://www.spigotmc.org/members/izygiss.116893/)
+
+## Portuguese
+language: PT /PT-BR
+translator: Sakanas
+
+## Norwegian
+language: NOR
+translator: Sindre
