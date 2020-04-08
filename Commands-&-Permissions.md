@@ -1,8 +1,5 @@
 # Commands
 
-## mytrip.*
-* allows use of all commans and drugs
-
 ## /mytrip
 * returns a list of all usable commands
 
@@ -19,6 +16,9 @@
 > 
 # Permissions
 
+## mytrip.*
+* allows use of all commans and drugs
+
 ## mytrip.remove
 * allows use of /mytrip remove
 
@@ -30,6 +30,12 @@
 
 ## mytrip.help
 * allows use of /mytrip help
+
+## mytrip.craft.druggingstation
+* allows craft druggingstation
+
+## mytrip.use.druggingstation
+* allows craft druggingstation
 
 ## mytrip.craft.drugnumber
 * allows to craft drug with drugnumber
