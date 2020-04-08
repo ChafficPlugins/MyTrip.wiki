@@ -31,10 +31,10 @@
 ## mytrip.help
 * allows use of /mytrip help
 
-## mytrip.craft.<drugnumber>
+## mytrip.craft.drugnumber
 * allows to craft drug with drugnumber
 
-## mytrip.use.<drugnumber>
+## mytrip.use.drugnumber
 * allows to consume drug with drugnumber
 
 ### How to find out drugnumber
