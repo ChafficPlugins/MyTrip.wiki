@@ -31,3 +31,11 @@ translator: Sakanas
 ## Norwegian
 language: NOR
 translator: Sindre
+
+## Spanish
+language: ES
+translator: luispradoangel2
+
+## Hungarian
+language: HU
+translator: timikayak01
