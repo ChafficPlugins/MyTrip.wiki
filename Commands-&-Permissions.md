@@ -19,6 +19,12 @@
 ## mytrip.*
 * allows use of all commans and drugs
 
+## mytrip.use.*
+* allows use of all drugs
+
+## mytrip.craft.*
+* allows to craft all drugs
+
 ## mytrip.remove
 * allows use of /mytrip remove
 
