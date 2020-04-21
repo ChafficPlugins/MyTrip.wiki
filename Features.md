@@ -11,7 +11,7 @@ Anti toxin removes all effects a player received by drugs. There is also the cha
 Drugs have a quality which can be seen after you crafted it. The quality decides how long a trip will last.
 ## overdose
 If a player takes to many drugs he'll get a wither effect, which will kill him if he doesn't take antitoxin.
-## Permissions
+## permissions
 You can give players permissions for nearly everything. [Here](https://github.com/Chafficui/MyTrip/wiki/Commands-&-Permissions#permissions)is a list of permissions.
-## Languages
+## languages
 Due to a very active community, the plugin has been translated partly to eleven languages. [List](https://github.com/Chafficui/MyTrip/wiki/Languages).
