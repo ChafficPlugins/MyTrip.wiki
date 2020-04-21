@@ -1,6 +1,6 @@
 # Can be choosen in config.yml (since v0.1.1-alpha.6)
 
-Most languages are unfinished.
+Most languages are unfinished. If you got finished language.yml files please send them to me at [spigot](https://www.spigotmc.org/resources/authors/chaffic.308193/). 
 
 ## English
 language: EN
