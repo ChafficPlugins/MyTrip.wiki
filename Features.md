@@ -4,7 +4,7 @@ create as many drugs as you want with infinite effects in [drugs.yml](https://gi
 ## druggingstation
 an extra craftingplace where only drugs can be crafted. [Recipe](https://github.com/Chafficui/MyTrip/wiki/Drugs#druggingstation). Can be turned off in config.yml.
 ## addiction
-Players can get addicted to drugs, while they take it. If a player is addicted he will get bad effects time to time until he takes the drug again or anti toxin
+Players can get addicted to drugs, while they take it. If a player is addicted he will get bad effects time to time until he takes the drug again or [anti toxin](https://github.com/Chafficui/MyTrip/wiki/Features#anti-toxin).
 ## anti toxin
 Anti toxin removes all effects a player received by drugs. There is also the chance to remove or reduce addiction. [Recipe](https://github.com/Chafficui/MyTrip/wiki/Drugs#anti-toxin).
 ## drug quality
