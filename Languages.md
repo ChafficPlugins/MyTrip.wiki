@@ -1,5 +1,7 @@
 # Can be choosen in config.yml (since v0.1.1-alpha.6)
 
+Most languages are unfinished.
+
 ## English
 language: EN
 translator: [Chaffic](https://www.spigotmc.org/resources/authors/chaffic.308193/)
