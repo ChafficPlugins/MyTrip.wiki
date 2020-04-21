@@ -12,6 +12,6 @@ Drugs have a quality which can be seen after you crafted it. The quality decides
 ## overdose
 If a player takes to many drugs he'll get a wither effect, which will kill him if he doesn't take antitoxin.
 ## permissions
-You can give players permissions for nearly everything. [Here](https://github.com/Chafficui/MyTrip/wiki/Commands-&-Permissions#permissions)is a list of permissions.
+You can give players permissions for nearly everything. [All permissions](https://github.com/Chafficui/MyTrip/wiki/Commands-&-Permissions#permissions).
 ## languages
 Due to a very active community, the plugin has been translated partly to eleven languages. [List](https://github.com/Chafficui/MyTrip/wiki/Languages).
