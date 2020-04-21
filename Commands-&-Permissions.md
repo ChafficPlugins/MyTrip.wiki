@@ -20,10 +20,10 @@
 * allows use of all commans and drugs
 
 ## mytrip.use.*
-* allows use of all drugs
+* allows use of all items
 
 ## mytrip.craft.*
-* allows to craft all drugs
+* allows to craft all items
 
 ## mytrip.remove
 * allows use of /mytrip remove
@@ -42,6 +42,12 @@
 
 ## mytrip.use.druggingstation
 * allows craft druggingstation
+
+## mytrip.craft.antitoxin
+* allows craft antitoxin
+
+## mytrip.use.antitoxin
+* allows craft antitoxin
 
 ## mytrip.craft.drugnumber
 * allows to craft drug with drugnumber
