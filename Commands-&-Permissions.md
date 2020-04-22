@@ -3,7 +3,7 @@
 ## /mytrip
 * returns a list of all usable commands
 
-## /mytrip help
+## /mytrip list
 * returns all consumable drugs added to the game
 
 ## /mytrip remove
@@ -28,14 +28,11 @@
 ## mytrip.remove
 * allows use of /mytrip remove
 
-## mytrip.main
-* allows use of /mytrip
-
 ## mytrip.reload
 * allows use of /mytrip reload
 
-## mytrip.help
-* allows use of /mytrip help
+## mytrip.list
+* allows use of /mytrip list
 
 ## mytrip.craft.druggingstation
 * allows craft druggingstation
