@@ -7,7 +7,7 @@ All drugs are working exactly like this but with their own ingrediants.
 If experimental feature druggingstation is activated you can only craft drugs in there.
 
 ## Druggingstation
-![](https://www.spigotmc.org/attachments/druggingstation-png.501881/)
+![](https://www.spigotmc.org/attachments/druggingstation-png.507500/)
 
 ## Anti toxin
 ![](https://www.spigotmc.org/attachments/antitoxin-png.506808/)
