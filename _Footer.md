@@ -3,3 +3,4 @@
 ## [Drugs](https://github.com/Chafficui/MyTrip/wiki/Drugs)
 ## [Features](https://github.com/Chafficui/MyTrip/wiki/Features)
 ## [Languages](https://github.com/Chafficui/MyTrip/wiki/Languages)
+## [Setup](https://github.com/Chafficui/MyTrip/wiki/Setup)
