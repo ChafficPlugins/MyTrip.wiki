@@ -28,9 +28,6 @@
 ## mytrip.remove
 * allows use of /mytrip remove
 
-## mytrip.reload
-* allows use of /mytrip reload
-
 ## mytrip.list
 * allows use of /mytrip list
 
