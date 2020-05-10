@@ -12,6 +12,9 @@ You can only craft drugs in drug set
 ## Anti toxin
 ![](https://www.spigotmc.org/attachments/antitoxin-png.506808/)
 
+## Drug test
+![](https://www.spigotmc.org/attachments/drug-test-png.513697/)
+
 # Creating own drugs
 
 ## drugs.yml
