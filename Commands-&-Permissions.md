@@ -9,8 +9,17 @@
 ## /mytrip remove
 * removes all drugeffects
 
+## /mytrip give <drugname> <quality>
+* gives a drug with specified quality
+
 ## /mytrip reload
 * reloads config file
+
+## /mytrip create
+* to create drugs
+
+## /mytrip redeem
+* to redeem a premium code
 > 
 > 
 > 
@@ -31,17 +40,23 @@
 ## mytrip.list
 * allows use of /mytrip list
 
-## mytrip.craft.druggingstation
-* allows craft druggingstation
+## mytrip.craft.drugset
+* allows craft drugset
 
-## mytrip.use.druggingstation
-* allows craft druggingstation
+## mytrip.use.drugset
+* allows craft drugset
 
 ## mytrip.craft.antitoxin
 * allows craft antitoxin
 
 ## mytrip.use.antitoxin
 * allows craft antitoxin
+
+## mytrip.craft.drugtest
+* allows craft drugtest
+
+## mytrip.use.drugtest
+* allows craft drugtest
 
 ## mytrip.craft.drugnumber
 * allows to craft drug with drugnumber
