@@ -9,7 +9,7 @@
 ## /mytrip remove
 * removes all drugeffects
 
-## /mytrip reciver <player>
+## /mytrip recover <player>
 * removes the addiction of a player
 
 ## /mytrip give <drugname> <quality>
