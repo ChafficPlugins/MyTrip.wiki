@@ -1,28 +1,36 @@
 # Commands
 
-## /mytrip
+## /mytrip || /mytrip help
 * returns a list of all usable commands
+* perms: mytrip.*
 
 ## /mytrip list
 * returns all consumable drugs added to the game
+* perms: mytrip.* / mytrip.list
 
 ## /mytrip remove
 * removes all drugeffects
+* perms: mytrip.* / mytrip.remove
 
 ## /mytrip recover <player>
 * removes the addiction of a player
+* perms: mytrip.*
 
 ## /mytrip give <drugname> <quality>
 * gives a drug with specified quality
+* perms: mytrip.*
 
 ## /mytrip reload
 * reloads config file
+* perms: mytrip.*
 
 ## /mytrip create
 * to create drugs
+* perms: mytrip.*
 
 ## /mytrip redeem
 * to redeem a premium code
+* perms: mytrip.*
 > 
 > 
 > 
