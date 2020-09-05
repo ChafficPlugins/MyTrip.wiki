@@ -28,9 +28,6 @@
 * to create drugs
 * perms: mytrip.*
 
-## /mytrip redeem
-* to redeem a premium code
-* perms: mytrip.*
 > 
 > 
 > 
