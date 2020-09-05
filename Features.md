@@ -1,7 +1,7 @@
 # Features
 ## unlimited custom drugs
 create as many drugs as you want with infinite effects in [drugs.yml](https://github.com/Chafficui/MyTrip/wiki/Drugs#drugsyml)
-## druggingstation
+## drug set
 an extra craftingplace where only drugs can be crafted. [Recipe](https://github.com/Chafficui/MyTrip/wiki/Drugs#druggingstation). Can be turned off in config.yml.
 ## addiction
 Players can get addicted to drugs, while they take it. If a player is addicted he will get bad effects time to time until he takes the drug again or [anti toxin](https://github.com/Chafficui/MyTrip/wiki/Features#anti-toxin).
