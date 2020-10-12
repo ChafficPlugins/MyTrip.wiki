@@ -1,10 +1,7 @@
 # Crafting
 
 ## Recipe
-![](https://www.spigotmc.org/attachments/lsd-png.499358/)
-
-All drugs are working exactly like this but with their own ingredients. You can get a list of all drugs and their recipes by doing `/mt list`.
-You can only craft drugs in drug set
+Just do `/mt ls` to see all drugs and their recipes
 
 ## Drug set
 ![](https://www.spigotmc.org/attachments/druggingstation-png.507500/)
@@ -17,5 +14,12 @@ You can only craft drugs in drug set
 
 # Creating own drugs
 
+_recommended way_
+## /mt create <drugname>
+1. do /mt create <drugname>
+2. Follow the creation GUI
+3. (_optional_) edit the drug in drugs.yml
+
+_not recommended way_
 ## drugs.yml
 ![](https://www.spigotmc.org/attachments/drugcreation-png.506809/)
