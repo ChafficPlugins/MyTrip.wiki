@@ -10,5 +10,5 @@ You should run craftbukkit/spigot/paper or other fork versions of bukkit at your
 * **7. (_optional_) assign permissions, using [LuckPerms](https://www.spigotmc.org/resources/luckperms-an-advanced-permissions-plugin.28140/)or a different permissions plugin. ([List of permissions](https://github.com/Chafficui/MyTrip/wiki/Commands-&-Permissions#permissions))**
 * **8. Check if all drugs are loaded correctly by using /mt list. If some of them are marked red, check console for errors and fix them.**
 * **9. Craft a [drug set](https://github.com/Chafficui/MyTrip/wiki/Drugs#drug-set) (if activated) and open drug creation menu by clicking on the placed drug set.**
-* **10. [Craft your first drug.](https://github.com/Chafficui/MyTrip/wiki/Drugs#recipe)** Do /mt list to view all registered drugs, with their ingredients.
+* **10. [Craft your first drug.](https://github.com/Chafficui/MyTrip/wiki/Drugs#recipe)** Do /mt list to view all registered drugs, with their ingredients.**
 * Still troubles? [Join discord!](https://discord.gg/xnBXntp)
