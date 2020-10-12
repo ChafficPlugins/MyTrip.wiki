@@ -21,8 +21,7 @@
 * perms: mytrip.*
 
 ## /mytrip reload
-* reloads config file
-* perms: mytrip.*
+* **there is NO reload command! Use server restart!**
 
 ## /mytrip create
 * to create drugs
