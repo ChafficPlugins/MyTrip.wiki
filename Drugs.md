@@ -14,12 +14,12 @@ Just do `/mt ls` to see all drugs and their recipes
 
 # Creating own drugs
 
-_recommended way_
 ## /mt create <drugname>
+_recommended way_
 1. do /mt create <drugname>
 2. Follow the creation GUI
 3. (_optional_) edit the drug in drugs.yml
 
-_not recommended way_
 ## drugs.yml
+_not recommended way_
 ![](https://www.spigotmc.org/attachments/drugcreation-png.506809/)
