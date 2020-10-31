@@ -7,10 +7,10 @@ Just do `/mt ls` to see all drugs and their recipes
 ![](https://i.ibb.co/FHRfZtD/Drugset.png)
 
 ## Anti toxin
-![](https://ibb.co/6mpD4RW)
+![](https://i.ibb.co/G01CVv5/Antitoxin.png)
 
 ## Drug test
-![](https://ibb.co/3kgPmkW)
+![](https://i.ibb.co/N7cG27p/drug-test.png)
 
 # Creating own drugs
 
