@@ -1,6 +1,9 @@
 # Setup
 ### Do you have troubles setting up MyTrip at your server? Follow these steps to run it perfectly.
 You should run craftbukkit/spigot/paper or other fork versions of bukkit at your server. Otherwise it won't work.
+## Video tutorial
+[Link to the video](https://youtu.be/mq2TKRlsZYw)
+## Text tutorial
 * **1. put MyTrip into /plugins folder**
 * **2. (_optional_) download a permissionsplugin (like [LuckPerms](https://www.spigotmc.org/resources/luckperms-an-advanced-permissions-plugin.28140/)), put it into /plugins folder and turn "settings.permissions" in config.yml to "true"**
 * **3. restart the server**
