@@ -1,4 +1,5 @@
 [![https://cdn.apexminecrafthosting.com/img/theme/apex-hosting-mobile.png](https://cdn.apexminecrafthosting.com/img/theme/apex-hosting-mobile.png)]('https://billing.apexminecrafthosting.com/aff.php?aff=4253')
+**[START YOUR SERVER!](https://billing.apexminecrafthosting.com/aff.php?aff=4253)**
 # MyTrip
 ## Add Drugs to Minecraft
 
