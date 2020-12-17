@@ -1,5 +1,4 @@
 [![https://shockbyte.com/assets/img/partners/twitch/shockbyte_affiliate.png](https://shockbyte.com/assets/img/partners/twitch/shockbyte_affiliate.png)](https://shockbyte.com/billing/aff.php?aff=4416)  
-**[START YOUR SERVER!](https://shockbyte.com/billing/aff.php?aff=4416)**
 # MyTrip
 ## Add Drugs to Minecraft
 
