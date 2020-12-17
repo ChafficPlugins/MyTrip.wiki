@@ -1,5 +1,5 @@
-[![https://cdn.apexminecrafthosting.com/img/theme/apex-hosting-mobile.png](https://cdn.apexminecrafthosting.com/img/theme/apex-hosting-mobile.png)]('https://billing.apexminecrafthosting.com/aff.php?aff=4253')    
-**[START YOUR SERVER!](https://billing.apexminecrafthosting.com/aff.php?aff=4253)**
+[url=https://shockbyte.com/billing/aff.php?aff=4416][img]https://shockbyte.com/assets/img/partners/twitch/shockbyte_affiliate.png[/img][/url]  
+**[START YOUR SERVER!](https://shockbyte.com/billing/aff.php?aff=4416)**
 # MyTrip
 ## Add Drugs to Minecraft
 
