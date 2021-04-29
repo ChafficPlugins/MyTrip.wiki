@@ -65,12 +65,8 @@
 ## mytrip.use.drugtest
 * allows craft drugtest
 
-## mytrip.craft.drugnumber
-* allows to craft drug with drugnumber
+## mytrip.craft.drugname
+* allows to craft drug with drugname
 
-## mytrip.use.drugnumber
-* allows to consume drug with drugnumber
-
-### How to find out drugnumber
-Enter drugs.yml
-![](https://www.spigotmc.org/attachments/drugcreation-png.501022/)
+## mytrip.use.drugname
+* allows to consume drug with drugname
