@@ -1,36 +1,47 @@
 # Commands
 
-## /mytrip || /mytrip help
+## /mytrip help
 * returns a list of all usable commands
-* perms: mytrip.*
+* perms: mytrip.* / mytrip.help
+
+## /mytrip info
+* shows information about the plugin
+* perms: no permissions
 
 ## /mytrip list
 * returns all consumable drugs added to the game
 * perms: mytrip.* / mytrip.list
 
-## /mytrip remove
-* removes all drugeffects
-* perms: mytrip.* / mytrip.remove
+## /mytrip recover [player]
+* removes all drug effects
+* perms: mytrip.* / mytrip.recover / mytrip.recover.self / mytrip.recover.others
 
-## /mytrip recover <player>
-* removes the addiction of a player
-* perms: mytrip.*
-
-## /mytrip give <drugname> <quality>
+## /mytrip give drugname [player]
 * gives a drug with specified quality
-* perms: mytrip.*
+* perms: mytrip.* / mytrip.give / mytrip.give.self / mytrip.give.others
 
-## /mytrip reload
-* **there is NO reload command! Use server restart!**
+## /mytrip create drugname
+* Opens the drug creation gui
+* perms: mytrip.* / mytrip.create
 
-## /mytrip create
-* to create drugs
-* perms: mytrip.*
+## /mytrip addictions clear [player]
+* removes all addictions of a certain player
+* perms: mytrip.* / mytrip.addictions / mytrip.addictions.clear / mytrip.addictions.clear.self / mytrip.addictions.clear.others
+
+## /mytrip addictions list [player]
+* lists all addictions of a certain player
+* perms: mytrip.* / mytrip.addictions / mytrip.addictions.list / mytrip.addictions.list.self / mytrip.addictions.list.others
+
+## /mytrip addictions add drugname [player]
+* adds an addiction to a certain player
+* perms: mytrip.* / mytrip.addictions / mytrip.addictions.add / mytrip.addictions.add.self / mytrip.addictions.add.others
 
 > 
 > 
 > 
 # Permissions
+
+By default, permissions are turned off. This means that only op players are allowed to use any commands, but all players are allowed to craft and use drugs and drug items.
 
 ## mytrip.*
 * allows use of all commans and drugs
@@ -40,12 +51,6 @@
 
 ## mytrip.craft.*
 * allows to craft all items
-
-## mytrip.remove
-* allows use of /mytrip remove
-
-## mytrip.list
-* allows use of /mytrip list
 
 ## mytrip.craft.drugset
 * allows craft drugset
