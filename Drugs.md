@@ -20,6 +20,6 @@ _recommended way_
 2. Follow the creation GUI
 3. (_optional_) edit the drug in drugs.yml
 
-## drugs.yml
-_not recommended way_
-![](https://www.spigotmc.org/attachments/drugcreation-png.506809/)
+## drugs.json
+_not recommended way_    
+The drugs file is formatted in json. If you know how to read it, feel free to edit things in there. _If not, you should not do this!!!_
